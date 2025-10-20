@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Explorer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container my-5">
+        <h1 class="text-center text-success mb-4">🔎 Ayurvedic Food Explorer</h1>
+
+        <form method="POST" class="card p-4 shadow-lg">
+            <div class="input-group">
+                <input type="text" name="food_name" class="form-control" placeholder="Enter food name..." required>
+                <button type="submit" class="btn btn-primary">Search</button>
+            </div>
+        </form>
+
+        {% if search_result is not none %}
+            <div class="card mt-4 shadow-lg">
+                <div class="card-body">
+                    <h4>Search Results</h4>
+                    {% if search_result.empty %}
+                        <p class="text-muted">No foods found for your search.</p>
+                    {% else %}
+                        <ul class="list-group">
+                        {% for _, row in search_result.iterrows() %}
+                            <li class="list-group-item">
+                                <strong>{{ row["Food Name"] }}</strong> — {{ row["Property"] }}
+                            </li>
+                        {% endfor %}
+                        </ul>
+                    {% endif %}
+                </div>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>

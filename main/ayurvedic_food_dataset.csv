@@ -1,0 +1,50 @@
+Food Name,Calories,Protein (g),Carbs (g),Fat (g),Rasa (Taste),Property,Dosha Effect
+"Rice (White, cooked)",130,2.7,28.0,0.3,Sweet,"Light, Cooling","Pacifies Pitta, Aggravates Kapha"
+Brown Rice,112,2.6,23.0,0.9,Sweet,"Heavy, Dry","Balances Kapha, May aggravate Vata"
+Wheat Roti,110,3.0,22.0,0.4,Sweet,"Heavy, Warm","Balances Vata, Increases Kapha"
+Moong Dal (cooked),105,7.0,19.0,1.0,"Sweet, Astringent","Light, Easy to digest",Balances all Doshas
+Toor Dal,120,6.0,21.0,1.5,"Sweet, Astringent","Light, Warm",Balances Vata & Kapha
+Chana Dal,130,7.0,22.0,2.0,"Sweet, Astringent","Heavy, Warm","Balances Kapha, May increase Vata"
+Urad Dal,150,8.0,25.0,2.0,Sweet,"Heavy, Oily",Increases Kapha & Pitta
+Rajma (Kidney Beans),140,8.0,25.0,1.0,Sweet,"Heavy, Hard to digest",Increases Vata
+Chickpeas (Chana),164,9.0,27.0,3.0,Sweet,Heavy,"Increases Vata, Good for Kapha"
+Milk (Cow),60,3.2,5.0,3.5,Sweet,"Heavy, Cooling","Balances Vata & Pitta, Increases Kapha"
+Curd (Yogurt),98,11.0,4.7,5.0,Sour,"Heavy, Cooling",Increases Kapha & Pitta
+Buttermilk,40,3.0,4.0,1.0,Sour,"Light, Digestive",Balances Vata & Kapha
+Paneer,265,18.0,1.2,20.0,Sweet,"Heavy, Cooling",Increases Kapha
+Ghee,120,0.0,0.0,13.0,Sweet,"Heavy, Oily, Warm","Balances Vata & Pitta, Increases Kapha"
+Butter,100,0.1,0.0,11.0,Sweet,"Heavy, Cooling",Increases Kapha
+Cucumber,15,0.6,3.0,0.1,"Sweet, Astringent","Cooling, Light","Pacifies Pitta, Increases Vata"
+Tomato,18,0.9,3.9,0.2,Sour,"Light, Heating",Increases Pitta
+Spinach,23,2.9,3.6,0.4,"Astringent, Bitter","Light, Cooling",Balances Pitta & Kapha
+Fenugreek Leaves,50,4.0,6.0,1.0,Bitter,"Light, Heating",Balances Kapha & Pitta
+Onion,40,1.1,9.0,0.1,"Sweet, Pungent",Heating,"Balances Vata, Increases Pitta"
+Garlic,149,6.4,33.0,0.5,Pungent,Heating,"Balances Kapha & Vata, Increases Pitta"
+Potato (boiled),87,2.0,20.0,0.1,Sweet,"Heavy, Cooling","Balances Vata, Increases Kapha"
+Sweet Potato,86,1.6,20.0,0.1,Sweet,"Heavy, Nourishing","Balances Vata & Pitta, Increases Kapha"
+Carrot,41,0.9,10.0,0.2,Sweet,"Light, Cooling",Balances Vata & Kapha
+Beetroot,43,1.6,10.0,0.2,Sweet,"Heavy, Cooling",Increases Kapha
+Apple,52,0.3,14.0,0.2,"Sweet, Astringent","Cooling, Light",Balances Pitta & Kapha
+Banana,89,1.1,23.0,0.3,Sweet,"Heavy, Cooling",Increases Kapha
+Mango (ripe),60,0.8,15.0,0.4,Sweet,"Heavy, Heating",Increases Pitta & Kapha
+Orange,47,0.9,12.0,0.1,"Sour, Sweet","Light, Cooling","Balances Vata, Increases Pitta"
+Papaya,43,0.5,11.0,0.3,Sweet,"Light, Cooling",Balances Vata & Kapha
+Grapes,67,0.6,17.0,0.4,Sweet,"Heavy, Cooling",Increases Kapha
+Pomegranate,83,1.7,19.0,1.2,"Sweet, Astringent","Light, Cooling",Balances all Doshas
+Watermelon,30,0.6,8.0,0.2,Sweet,"Cooling, Light","Pacifies Pitta, Increases Kapha"
+Coconut Water,19,0.7,4.0,0.1,Sweet,"Cooling, Light",Balances Pitta & Vata
+Tea (Black),1,0.0,0.0,0.0,"Bitter, Astringent","Light, Heating",Increases Vata & Pitta
+Coffee,2,0.1,0.0,0.0,Bitter,"Light, Heating",Increases Vata & Pitta
+Green Tea,2,0.0,0.0,0.0,"Bitter, Astringent","Light, Cooling",Balances Kapha & Pitta
+Turmeric,350,8.0,65.0,3.0,"Bitter, Pungent","Light, Heating",Balances all Doshas
+Ginger (Fresh),80,2.0,18.0,0.8,Pungent,"Heating, Light","Balances Kapha & Vata, Increases Pitta"
+Chili Pepper,40,2.0,9.0,0.4,Pungent,"Hot, Light",Increases Pitta
+Black Pepper,250,10.0,64.0,3.0,Pungent,Heating,Balances Kapha
+Coriander,23,2.1,3.7,0.5,"Sweet, Astringent",Cooling,Balances Pitta
+Fennel Seeds,345,16.0,52.0,15.0,Sweet,Cooling,Balances Pitta & Vata
+Cardamom,311,11.0,68.0,7.0,"Sweet, Pungent","Light, Cooling",Balances Kapha & Pitta
+Clove,274,6.0,65.0,13.0,Pungent,Heating,Balances Kapha & Vata
+Mustard Seeds,508,26.0,28.0,36.0,Pungent,Heating,"Balances Kapha, Increases Pitta"
+Sesame Seeds,573,18.0,23.0,50.0,"Sweet, Bitter","Heavy, Heating","Balances Vata, Increases Pitta & Kapha"
+Almonds,579,21.0,22.0,49.0,Sweet,"Heavy, Heating","Balances Vata, Increases Pitta & Kapha"
+Cashews,553,18.0,30.0,44.0,Sweet,"Heavy, Heating",Increases Kapha & Pitta
